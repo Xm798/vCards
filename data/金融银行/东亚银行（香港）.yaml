@@ -1,0 +1,19 @@
+basic:
+  organization: 东亚银行（香港）
+  cellPhone:
+    - +852 22111333
+    - number: 400-842-7695
+      label: 内地客户服务热线
+    - number: +852 22111188
+      label: 显卓私人理财客户
+    - number: +852 22111122
+      label: 显卓理财客户
+    - number: +852 22111888
+      label: 电话理财
+    - number: +852 22111321
+      label: 网上及手机银行
+    - number: +852 36086628
+      label: 信用卡
+    - number: +852 22111862
+      label: 挂失热线
+  url: https://www.hkbea.com
